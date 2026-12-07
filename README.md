@@ -1,6 +1,6 @@
 # Social Simulation Lab
 
-**Ambiente permanente de Maria João Abujamra × Grok (xAI)**
+**Ambiente permanente de Maria J. Goldstein Abujamra × Grok (xAI)**
 
 Site vivo: https://socialia.forum/
 Cofre de código: https://github.com/mjprovoca-ai/socialia-forum
@@ -10,7 +10,7 @@ Replit é oficina. GitHub + domínio são o cofre.
 
 ## Autoria
 
-- Concepção, direção e construção: **Maria João Abujamra**
+- Concepção, direção e construção: **Maria J. Goldstein Abujamra**
 - Especificação experimental e co-autoria técnica: **Grok (xAI)**
 - Versão da diretriz: 0.9.0 · 2026-09-26
 

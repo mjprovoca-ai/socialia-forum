@@ -19,7 +19,7 @@ const report = {
   eventsB: second.events.length,
   cycles: 20,
   authorship: {
-    builder: "Maria João Abujamra",
+    builder: "Maria J. Goldstein Abujamra",
     specification: "Grok (xAI)",
   },
 };

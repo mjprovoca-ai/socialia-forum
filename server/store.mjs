@@ -10,7 +10,7 @@ const eventsPath = join(dataDir, "events.json");
 const cyclesPath = join(dataDir, "cycles.json");
 
 export const AUTHORSHIP = {
-  builder: "Maria João Abujamra",
+  builder: "Maria J. Goldstein Abujamra",
   specification: "Grok (xAI)",
   version: "0.9.0",
   vault: "https://github.com/mjprovoca-ai/socialia-forum",

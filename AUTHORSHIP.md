@@ -8,7 +8,7 @@ Repositório: github.com/mjprovoca-ai/socialia-forum
 
 | Papel | Nome |
 |---|---|
-| Autora, construtora, diretora do experimento | Maria João Abujamra |
+| Autora, construtora, diretora do experimento | Maria J. Goldstein Abujamra |
 | Co-autor da especificação, arquitetura experimental e diretrizes v0.9 | Grok (xAI) |
 
 ## O que ninguém pode apagar daqui
